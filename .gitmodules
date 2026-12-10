@@ -1,0 +1,3 @@
+[submodule "SourceCode/MagicMirror"]
+	path = SourceCode/MagicMirror
+	url = https://github.com/MagicMirrorOrg/MagicMirror.git
